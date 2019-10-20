@@ -1,13 +1,13 @@
-# After completing this unit you will be able to:
+## After completing this unit you will be able to:
 - [x] You will be able to explain the difference between virtualization and containerization
 - [x] You will be able to build and remove a docker image
 - [x] You will be able to use a docker container to run an image
 - [x] You will be able to start, stop, and remove a container
-# Videos
-# Readings
-# Hands-On
+## Videos
+## Readings
+## Hands-On
 [[Hands On Instructions]]
-# Module Completion Checklist
+## Module Completion Checklist
 - [x] Verify that you have Windows 10 Pro, Enterprise, or Education installed
 - [x] Update your Windows 10 installation to 1903
 - [x] Signup for Docker
