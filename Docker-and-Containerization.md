@@ -1,4 +1,4 @@
-Welcome to the module1 wiki!## After completing this unit you will be able to:
+## After completing this unit you will be able to:
 - [x] You will be able to explain the difference between virtualization and containerization
 - [x] You will be able to build and remove a docker image
 - [x] You will be able to use a docker container to run an image
